@@ -7,7 +7,7 @@
     "url": "https://github.com/vei66rus/toolsgambling-mcp",
     "source": "github"
   },
-  "description": "Read-only Model Context Protocol server for verified slot RTP builds, SHA-256 receipts, expected-loss math, and casino operator storefront audits.",
+  "description": "Read-only MCP server for verified slot RTP, SHA-256 receipts, EV math, and 27 casino audits.",
   "version": "1.0.0",
   "remotes": [
     {
