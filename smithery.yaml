@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        title: ToolsGambling Research API Key
+        description: Optional free Early Access research key from https://toolsgambling.com/rtp/api#keys
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.mjs'],
+      env: config?.apiKey ? { TOOLSGAMBLING_API_KEY: config.apiKey } : {}
+    })

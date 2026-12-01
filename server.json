@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.vei66rus/toolsgambling-mcp",
+  "title": "ToolsGambling Slot RTP & Casino Audit MCP",
+  "websiteUrl": "https://toolsgambling.com/rtp/api",
+  "repository": {
+    "url": "https://github.com/vei66rus/toolsgambling-mcp",
+    "source": "github"
+  },
+  "description": "Read-only Model Context Protocol server for verified slot RTP builds, SHA-256 receipts, expected-loss math, and casino operator storefront audits.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://toolsgambling.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "toolsgambling-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

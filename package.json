@@ -1,0 +1,40 @@
+{
+  "name": "toolsgambling-mcp",
+  "mcpName": "io.github.vei66rus/toolsgambling-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Evgeniy Volkov",
+  "homepage": "https://toolsgambling.com/rtp/api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vei66rus/toolsgambling-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vei66rus/toolsgambling-mcp/issues"
+  },
+  "description": "Read-only MCP stdio bridge for ToolsGambling Slot RTP database, operator audits, and expected-loss math.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "slot-rtp",
+    "rtp",
+    "casino-audit",
+    "igaming",
+    "expected-value"
+  ],
+  "bin": {
+    "toolsgambling-mcp": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "glama.json",
+    "server.json",
+    "smithery.yaml"
+  ]
+}
