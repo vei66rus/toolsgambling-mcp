@@ -2,6 +2,8 @@
 
 [![M8ven Verified](https://m8ven.ai/badge/mcp/vei66rus/toolsgambling-mcp?variant=verified)](https://m8ven.ai/mcp/vei66rus/toolsgambling-mcp?s=readme) [![toolsgambling-mcp MCP server](https://glama.ai/mcp/servers/vei66rus/toolsgambling-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vei66rus/toolsgambling-mcp)
 
+[![ToolsGambling Slot RTP & Casino Audit MCP server](https://mcprush.com/badge/toolsgambling-slot-rtp-casino-audit-mcp/card.svg)](https://mcprush.com/to/toolsgambling-slot-rtp-casino-audit-mcp?ref=badge)
+
 Zero-dependency Model Context Protocol (MCP) bridge for the read-only ToolsGambling Slot RTP and Casino Operator Audit server (`https://toolsgambling.com/mcp`).
 
 Covers 3,968 verified slot releases across 27 registered studio scrapers and 27 audited casino storefronts across 17 market feeds (US-NJ, UK, SE, DK, DE, NL, PT, FI, IT, ES, BE, RO, MT, EE, IE, GR, INTL), 20,198 catalog observations, and 101 verified cross-casino RTP splits with SHA-256 source receipts under `CC BY 4.0`.
