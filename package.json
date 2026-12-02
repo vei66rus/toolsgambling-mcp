@@ -26,6 +26,10 @@
   "bin": {
     "toolsgambling-mcp": "./index.mjs"
   },
+  "scripts": {
+    "build": "node --check index.mjs",
+    "test": "node --test test.mjs"
+  },
   "engines": {
     "node": ">=20.0.0"
   },

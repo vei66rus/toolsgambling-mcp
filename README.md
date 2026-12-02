@@ -1,5 +1,7 @@
 # toolsgambling-mcp
 
+[![M8ven Verified](https://m8ven.ai/badge/mcp/vei66rus/toolsgambling-mcp?variant=verified)](https://m8ven.ai/mcp/vei66rus/toolsgambling-mcp?s=readme) [![toolsgambling-mcp MCP server](https://glama.ai/mcp/servers/vei66rus/toolsgambling-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vei66rus/toolsgambling-mcp)
+
 Zero-dependency Model Context Protocol (MCP) bridge for the read-only ToolsGambling Slot RTP and Casino Operator Audit server (`https://toolsgambling.com/mcp`).
 
 Covers 3,968 verified slot releases across 27 registered studio scrapers and 27 audited casino storefronts across 17 market feeds (US-NJ, UK, SE, DK, DE, NL, PT, FI, IT, ES, BE, RO, MT, EE, IE, GR, INTL), 20,198 catalog observations, and 101 verified cross-casino RTP splits with SHA-256 source receipts under `CC BY 4.0`.
@@ -70,5 +72,9 @@ Or run locally from this package directory:
 ```bash
 node index.mjs
 ```
+
+## Glama MCP Inspector
+
+Browse tools, inspect the server quality score, or test the server online using [Glama MCP Inspector](https://glama.ai/mcp/inspector) via its [Glama MCP Server listing](https://glama.ai/mcp/servers/vei66rus/toolsgambling-mcp).
 
 All public RTP datasets and operator audits returned by the server carry `CC BY 4.0` attribution (`ToolsGambling`, `https://toolsgambling.com/rtp`).
